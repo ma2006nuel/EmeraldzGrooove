@@ -122,7 +122,7 @@ export default function Reviews() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {reviews.map((review) => (
-            <Card key={review.id} className="p-6 hover-elevate h-full flex flex-col">
+            <Card key={review.id} className="p-6 hover-elevate h-full flex flex-col hover:scale-105 hover:-rotate-1 transition-all duration-300 ease-out hover:shadow-xl hover:shadow-primary/10">
               {/* Header */}
               <div className="flex items-start justify-between mb-4">
                 <Badge className={`text-xs ${getTypeColor(review.type)}`}>

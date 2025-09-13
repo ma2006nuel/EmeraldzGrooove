@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { ExternalLink, Music, Play } from "lucide-react";
 import { SiSpotify, SiApplemusic, SiYoutube } from "react-icons/si";
-import bobbySkyzImage from "@assets/generated_images/BobbySkyz_profile_photo_f6e0c23c.png";
+import bobbySkyzImage from "@assets/Screenshot 2025-09-13 133927_1757742069421.png";
 import logoImage from "@assets/generated_images/Emerald_diamond_logo_ef4e168a.png";
 
 export default function FeaturedArtist() {
