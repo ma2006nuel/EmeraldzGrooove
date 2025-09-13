@@ -101,23 +101,23 @@ export default function ArtistsShowcase() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {artists.map((artist) => (
-            <Card key={artist.id} className="p-6 hover-elevate transition-all duration-300">
+            <Card key={artist.id} className="p-6 hover-elevate transition-all duration-300 hover:scale-105 hover:rotate-1 hover:shadow-2xl hover:shadow-primary/20 group">
               <div className="text-center mb-4">
                 {/* Artist Avatar - Using initials as placeholder */}
                 <div className="relative inline-block mb-4">
-                  <div className="w-20 h-20 bg-gradient-to-br from-primary to-primary/80 rounded-full flex items-center justify-center text-primary-foreground font-bold text-lg">
+                  <div className="w-20 h-20 bg-gradient-to-br from-primary to-primary/80 rounded-full flex items-center justify-center text-primary-foreground font-bold text-lg group-hover:scale-110 group-hover:rotate-12 transition-all duration-300 ease-out group-hover:shadow-lg group-hover:shadow-primary/30">
                     {getInitials(artist.name)}
                   </div>
-                  <div className="absolute -bottom-1 -right-1 w-6 h-6 bg-card border-2 border-card-border rounded-full flex items-center justify-center">
+                  <div className="absolute -bottom-1 -right-1 w-6 h-6 bg-card border-2 border-card-border rounded-full flex items-center justify-center group-hover:scale-125 group-hover:animate-bounce transition-all duration-300">
                     <Music2 className="w-3 h-3 text-primary" />
                   </div>
                 </div>
 
                 {/* Artist Name & Status */}
-                <h3 className="text-xl font-heading font-semibold text-card-foreground mb-2">
+                <h3 className="text-xl font-heading font-semibold text-card-foreground mb-2 group-hover:text-primary transition-colors duration-300">
                   {artist.name}
                 </h3>
-                <Badge className={`mb-3 ${getStatusColor(artist.status)}`}>
+                <Badge className={`mb-3 ${getStatusColor(artist.status)} group-hover:scale-110 transition-transform duration-300`}>
                   {artist.status}
                 </Badge>
                 <p className="text-primary font-medium text-sm mb-3">
@@ -126,16 +126,16 @@ export default function ArtistsShowcase() {
               </div>
 
               {/* Artist Bio */}
-              <p className="text-muted-foreground text-sm mb-6 leading-relaxed text-center">
+              <p className="text-muted-foreground text-sm mb-6 leading-relaxed text-center group-hover:text-card-foreground transition-colors duration-300">
                 {artist.bio}
               </p>
 
               {/* Action Buttons */}
-              <div className="flex gap-2">
+              <div className="flex gap-2 group-hover:scale-105 transition-transform duration-300">
                 <Button
                   variant="default"
                   size="sm"
-                  className="flex-1"
+                  className="flex-1 hover:scale-110 transition-all duration-200 hover:bg-primary/90"
                   onClick={() => handlePlayArtist(artist.name)}
                   data-testid={`button-play-${artist.id}`}
                 >
@@ -145,7 +145,7 @@ export default function ArtistsShowcase() {
                 <Button
                   variant="outline"
                   size="sm"
-                  className="flex-1"
+                  className="flex-1 hover:scale-110 transition-all duration-200 hover:border-primary hover:text-primary"
                   onClick={() => handleViewProfile(artist.name)}
                   data-testid={`button-profile-${artist.id}`}
                 >
